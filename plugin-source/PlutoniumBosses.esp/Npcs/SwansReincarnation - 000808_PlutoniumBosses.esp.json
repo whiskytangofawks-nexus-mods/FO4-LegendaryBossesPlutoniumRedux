@@ -9,6 +9,16 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "AchievementHarderTheyFallScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pAchievements",
+            "Object": "21666E:Fallout4.esm"
+          }
+        ]
+      },
+      {
         "Name": "MasterAmbushActorScript",
         "Properties": [
           {
@@ -18,28 +28,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
+            "Name": "LinkKeyword",
+            "Object": "02C967:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LinkKeyword",
-            "Object": "02C967:Fallout4.esm"
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "ambushOnTrigger",
             "Data": true
-          }
-        ]
-      },
-      {
-        "Name": "AchievementHarderTheyFallScript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pAchievements",
-            "Object": "21666E:Fallout4.esm"
           }
         ]
       }

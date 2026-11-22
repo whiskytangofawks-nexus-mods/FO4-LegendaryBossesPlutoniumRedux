@@ -1,0 +1,27 @@
+{
+  "ModKey": "PlutoniumBosses.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCRobot.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "PlutoniumCreatures.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

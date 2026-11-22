@@ -25,10 +25,10 @@
   "Unknown": 6346,
   "Factions": [
     {
-      "Faction": "01CBED:Fallout4.esm"
+      "Faction": "004385:DLCRobot.esm"
     },
     {
-      "Faction": "004385:DLCRobot.esm"
+      "Faction": "01CBED:Fallout4.esm"
     }
   ],
   "DeathItem": "000844:PlutoniumBosses.esp",

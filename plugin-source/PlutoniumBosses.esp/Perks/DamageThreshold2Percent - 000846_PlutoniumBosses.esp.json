@@ -24,7 +24,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -38,7 +37,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -52,7 +50,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -79,7 +76,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -89,7 +85,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -99,7 +94,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -126,7 +120,6 @@
             {
               "MutagenObjectType": "ConditionFloat",
               "CompareOperator": "LessThan",
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -142,7 +135,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -152,7 +144,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -162,7 +153,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -172,7 +162,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -199,7 +188,6 @@
             {
               "MutagenObjectType": "ConditionFloat",
               "CompareOperator": "LessThan",
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -215,7 +203,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x76F1E2",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -228,7 +215,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -242,7 +228,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -256,7 +241,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x76F1E2",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
